@@ -1,0 +1,14 @@
+# python Django project Documentation
+
+## Required instalization
+
+numpy
+pandas
+scipy
+matplotlib
+scikit-learn
+seaborn
+streamlit
+plotly
+django
+djangorestframework
